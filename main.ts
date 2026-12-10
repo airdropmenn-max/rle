@@ -1,1 +1,1 @@
-import{readdirSync as a,readFileSync as b,writeFileSync as c}from"fs";let{MAKEFUN_INPUT_DIR:i="/input",MAKEFUN_OUTPUT_DIR:o="/output"}=process.env,f=a(i)[0];c(o+"/"+f.replace(/..$/,"out"),b(i+"/"+f,"utf8").replace(/.*\n/"").replace(/(.)\1*/g,m=>m.length+m[0]))
+import{readdirSync as a,readFileSync as b,writeFileSync as c}from"fs";let{MAKEFUN_INPUT_DIR:i="/input",MAKEFUN_OUTPUT_DIR:o="/output"}=process.env,f=a(i)[0];c(o+"/"+f.replace(/..$/,"out"),b(i+"/"+f,"utf8").replace(/.*\n/,"").replace(/(.)\1*/g,m=>m.length+m[0]))
